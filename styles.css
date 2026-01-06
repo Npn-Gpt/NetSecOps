@@ -1,0 +1,79 @@
+/* Main layout */
+.main .block-container {
+    max-width: 1200px;
+    padding: 2rem 2rem 5rem;
+}
+
+/* Dashboard cards */
+.dashboard-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1.5rem;
+}
+
+/* Alert styling */
+.alert-high {
+    border-left: 4px solid #ff4b4b;
+}
+
+.alert-medium {
+    border-left: 4px solid #ffa500;
+}
+
+.alert-low {
+    border-left: 4px solid #f0ad4e;
+}
+
+/* Table styling */
+.stDataFrame {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+/* Status indicators */
+.status-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.status-active {
+    background-color: #4CAF50;
+}
+
+.status-inactive {
+    background-color: #f44336;
+}
+
+/* Buttons */
+.stButton>button {
+    border-radius: 4px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .main .block-container {
+        padding: 1rem 1rem 3rem;
+    }
+    
+    .dashboard-card {
+        padding: 1rem;
+    }
+}
